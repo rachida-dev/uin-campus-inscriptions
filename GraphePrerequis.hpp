@@ -49,7 +49,10 @@ public:
     [[nodiscard]] bool exigeTransitivement(const CodeUE& ue, const CodeUE& autre) const {
         return prerequisTransitifs(ue).contains(autre);
     }
-
+    // Toutes les paires (UE, prérequis), utile pour la sauvegarde.
+    [[nodiscard]] const std::map<CodeUE, std::set<CodeUE>>& adjacence() const {
+        return adjacence_;
+    }
 private:
     std::map<CodeUE, std::set<CodeUE>> adjacence_;
 };

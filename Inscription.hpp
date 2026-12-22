@@ -28,7 +28,7 @@ class Contrat {
 public:
     [[nodiscard]] int credits() const { return credits_; }
     [[nodiscard]] bool contient(const CodeUE& code) const { return codes_.contains(code); }
-
+    [[nodiscard]] const std::set<CodeUE>& codes() const { return codes_; }
     void afficher(std::ostream& os) const {
         os << "Contrat pedagogique : " << codes_.size() << " UE, "
            << credits_ << " credits\n";
