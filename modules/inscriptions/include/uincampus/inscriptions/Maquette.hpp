@@ -10,6 +10,7 @@
 
 // Élément de la maquette : une UE ou un regroupement d'éléments.
 // Classe de base abstraite, destructeur virtuel.
+// Interface sans donnée : pas d'invariant propre.
 class ElementMaquette {
 public:
     virtual ~ElementMaquette() = default;

@@ -13,6 +13,7 @@
 
 // Erreur de lecture ou d'ecriture d'un fichier, avec le nom du fichier,
 // le numero de ligne (0 = non applicable) et la cause.
+// Invariant : le message contient le fichier, la ligne éventuelle et la cause.
 class ErreurFichier : public std::runtime_error {
 public:
     ErreurFichier(const std::string& fichier, int ligne, const std::string& cause)

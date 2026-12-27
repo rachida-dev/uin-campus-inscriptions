@@ -49,6 +49,7 @@ private:
 };
 
 // Vérifie les règles d'inscription (prérequis, crédits).
+// Invariant : minimum <= maximum (vérifié par le constructeur).
 class ServiceInscription {
 public:
     ServiceInscription(const GraphePrerequis& graphe, RegleCredits regle)

@@ -1,0 +1,131 @@
+Start testing: Dec 27 22:51 Paris, Madrid
+----------------------------------------------------------
+1/5 Testing: verification
+1/5 Test: verification
+Command: "C:/Users/user/projet_cpp23/build/modules/inscriptions/verification.exe"
+Directory: C:/Users/user/projet_cpp23/build/modules/inscriptions
+"verification" start time: Dec 27 22:51 Paris, Madrid
+Output:
+----------------------------------------------------------
+OK     : code d'UE valide accepte
+OK     : code d'UE vide refuse (erreur)
+OK     : prerequis transitifs de INF301
+OK     : cycle de longueur 1 refuse (erreur)
+OK     : cycle de longueur 2 refuse (erreur)
+OK     : cycle de longueur 3 refuse (erreur)
+OK     : cycle refuse sans modifier le graphe
+OK     : total des credits de la maquette
+OK     : UE a zero credit refusee (erreur)
+OK     : inscription sans prerequis
+OK     : prerequis direct valide
+OK     : prerequis transitif manquant refuse (erreur)
+OK     : maximum de credits refuse (erreur)
+OK     : refus sans effet sur le contrat
+OK     : double inscription refusee (erreur)
+OK     : minimum de credits refuse (erreur)
+OK     : aller-retour par fichier (catalogue et prerequis)
+OK     : fichier corrompu refuse (erreur)
+
+18 / 18 verifications reussies
+<end of output>
+Test time =   5.52 sec
+----------------------------------------------------------
+Test Passed.
+"verification" end time: Dec 27 22:51 Paris, Madrid
+"verification" time elapsed: 00:00:05
+----------------------------------------------------------
+
+2/5 Testing: test_graphe
+2/5 Test: test_graphe
+Command: "C:/Users/user/projet_cpp23/build/modules/inscriptions/test_graphe.exe"
+Directory: C:/Users/user/projet_cpp23/build/modules/inscriptions
+"test_graphe" start time: Dec 27 22:51 Paris, Madrid
+Output:
+----------------------------------------------------------
+INF301 exige 2 UE (attendu : 2)
+Cycle de longueur 1 refuse : OK
+Cycle de longueur 2 refuse : OK
+Cycle de longueur 3 refuse : OK
+<end of output>
+Test time =   1.06 sec
+----------------------------------------------------------
+Test Passed.
+"test_graphe" end time: Dec 27 22:51 Paris, Madrid
+"test_graphe" time elapsed: 00:00:01
+----------------------------------------------------------
+
+3/5 Testing: test_maquette
+3/5 Test: test_maquette
+Command: "C:/Users/user/projet_cpp23/build/modules/inscriptions/test_maquette.exe"
+Directory: C:/Users/user/projet_cpp23/build/modules/inscriptions
+"test_maquette" start time: Dec 27 22:51 Paris, Madrid
+Output:
+----------------------------------------------------------
+Licence Informatique [10 cr]
+  Semestre 3 [10 cr]
+    Bloc Programmation [10 cr]
+      INF201 - POO en C++ (6 cr, obligatoire)
+      INF202 - Algorithmique (4 cr, optionnelle)
+<end of output>
+Test time =   0.20 sec
+----------------------------------------------------------
+Test Passed.
+"test_maquette" end time: Dec 27 22:51 Paris, Madrid
+"test_maquette" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/5 Testing: test_inscription
+4/5 Test: test_inscription
+Command: "C:/Users/user/projet_cpp23/build/modules/inscriptions/test_inscription.exe"
+Directory: C:/Users/user/projet_cpp23/build/modules/inscriptions
+"test_inscription" start time: Dec 27 22:51 Paris, Madrid
+Output:
+----------------------------------------------------------
+OK     : inscription sans prerequis
+OK     : prerequis direct valide
+OK     : prerequis transitif manquant refuse
+OK     : maximum de credits refuse
+OK     : refus sans effet sur le contrat
+OK     : double inscription refusee
+OK     : minimum de credits refuse
+Contrat pedagogique : 1 UE, 6 credits
+  - INF201
+<end of output>
+Test time =   0.25 sec
+----------------------------------------------------------
+Test Passed.
+"test_inscription" end time: Dec 27 22:51 Paris, Madrid
+"test_inscription" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/5 Testing: test_persistance
+5/5 Test: test_persistance
+Command: "C:/Users/user/projet_cpp23/build/modules/inscriptions/test_persistance.exe"
+Directory: C:/Users/user/projet_cpp23/build/modules/inscriptions
+"test_persistance" start time: Dec 27 22:51 Paris, Madrid
+Output:
+----------------------------------------------------------
+OK     : aller-retour du catalogue
+OK     : aller-retour des prerequis
+OK     : aller-retour des contrats
+         message : n_existe_pas.csv : fichier introuvable ou illisible
+OK     : fichier introuvable refuse (erreur)
+         message : t_mauvais1.csv (ligne 2) : nombre de colonnes incorrect (attendu 2)
+OK     : mauvais nombre de colonnes refuse (erreur)
+         message : t_mauvais2.csv (ligne 2) : nombre invalide : abc
+OK     : credits non numeriques refuses (erreur)
+         message : t_cycle.csv (ligne 3) : Cycle de prerequis : B1 <-> A1
+OK     : cycle dans le fichier refuse (erreur)
+         message : t_inconnue.csv (ligne 2) : UE inconnue : ZZZ999
+OK     : UE inconnue dans un contrat refusee (erreur)
+
+8 / 8 verifications reussies
+<end of output>
+Test time =   2.68 sec
+----------------------------------------------------------
+Test Passed.
+"test_persistance" end time: Dec 27 22:51 Paris, Madrid
+"test_persistance" time elapsed: 00:00:02
+----------------------------------------------------------
+
+End testing: Dec 27 22:51 Paris, Madrid

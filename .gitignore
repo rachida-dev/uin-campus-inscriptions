@@ -1,3 +1,9 @@
 *.exe
 .vscode/
 t_*.csv
+v_*.csv
+build/ cmake-build-*/
+CMakeFiles/ CMakeCache.txt
+cmake_install.cmake Makefile
+build.ninja.ninja_*
+*.o*.obj*.exe*.dll*.log

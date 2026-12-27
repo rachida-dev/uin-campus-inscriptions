@@ -2,8 +2,10 @@
 #include <memory>
 #include <set>
 #include <utility>
+#include <fstream>
+#include <vector>
 
-#include "Inscription.hpp"
+#include "persistance.hpp"
 
 namespace {
 
@@ -95,7 +97,27 @@ int main() {
     // --- Fichiers : a ajouter quand Persistance.hpp existera ---
     // aller-retour CSV : sauvegarder puis recharger, et comparer
     // fichier corrompu : doit etre refuse avec un message clair
+    // --- Fichiers : aller-retour et fichier corrompu ---
+    {
+        std::vector<LigneUE> catalogue;
+        catalogue.emplace_back(CodeUE{"INF101"}, "Intro", 4, true);
+        catalogue.emplace_back(CodeUE{"INF201"}, "POO", 6, true);
+        sauvegarderCatalogue("v_catalogue.csv", catalogue);
+        sauvegarderPrerequis("v_prerequis.csv", g);
 
+        const auto catalogue2 = chargerCatalogue("v_catalogue.csv");
+        const auto g2 = chargerPrerequis("v_prerequis.csv");
+        verifier(catalogue2.size() == 2
+                     && g2.prerequisDirects(CodeUE{"INF201"}).contains(CodeUE{"INF101"}),
+                 "aller-retour par fichier (catalogue et prerequis)");
+
+        {
+            std::ofstream out{"v_corrompu.csv"};
+            out << "ue;prerequis\nINF201\n";
+        }
+        verifier(leve<ErreurFichier>([] { (void)chargerPrerequis("v_corrompu.csv"); }),
+                 "fichier corrompu refuse (erreur)");
+    }
     std::cout << "\n" << (total - echecs) << " / " << total << " verifications reussies\n";
     return echecs == 0 ? 0 : 1;
 }
