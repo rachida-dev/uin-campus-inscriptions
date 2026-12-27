@@ -30,6 +30,7 @@ public:
 
     [[nodiscard]] int credits() const override { return credits_; }
     [[nodiscard]] const CodeUE& code() const { return code_; }
+    [[nodiscard]] const std::string& intitule() const { return intitule_; }
     [[nodiscard]] bool obligatoire() const { return obligatoire_; }
 
     void afficher(std::ostream& os, int niveau) const override {

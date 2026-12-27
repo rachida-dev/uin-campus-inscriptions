@@ -1,2 +1,3 @@
 *.exe
 .vscode/
+t_*.csv
