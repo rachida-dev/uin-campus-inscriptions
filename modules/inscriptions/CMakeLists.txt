@@ -1,7 +1,7 @@
 # Bibliotheque d'en-tetes du module (aucun fichier .cpp a compiler).
 add_library(uincampus_inscriptions INTERFACE)
 target_include_directories(uincampus_inscriptions INTERFACE
-    ${CMAKE_CURRENT_SOURCE_DIR}/include/uincampus/inscriptions)
+    ${CMAKE_CURRENT_SOURCE_DIR}/include)
 
 if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
     target_compile_options(uincampus_inscriptions INTERFACE -Wall -Wextra)
@@ -12,7 +12,7 @@ endif()
 
 # Application : le menu.
 add_executable(uin-inscriptions app/main.cpp)
-target_link_libraries(uin-inscriptions PRIVATE uincampus_inscriptions)
+target_link_libraries(uin-inscriptions PRIVATE uincampus_inscriptions uincampus_core)
 
 # Tests et programme de verification.
 foreach(nom verification test_graphe test_maquette test_inscription test_persistance)

@@ -1,8 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"C:/Users/user/projet_cpp23/build/cmake_install.cmake",
-		"C:/Users/user/projet_cpp23/build/modules/inscriptions/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

@@ -5,7 +5,7 @@
 #include <fstream>
 #include <vector>
 
-#include "persistance.hpp"
+#include "uincampus/inscriptions/Persistence.hpp"
 
 namespace {
 

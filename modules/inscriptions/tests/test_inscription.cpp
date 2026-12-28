@@ -1,7 +1,7 @@
 #include <iostream>
 #include <set>
 
-#include "Inscription.hpp"
+#include "uincampus/inscriptions/Inscription.hpp"
 
 namespace {
 

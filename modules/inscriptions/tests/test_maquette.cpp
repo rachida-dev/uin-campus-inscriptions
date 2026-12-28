@@ -1,7 +1,7 @@
 #include <iostream>
 #include <memory>
 
-#include "Maquette.hpp"
+#include "uincampus/inscriptions/Maquette.hpp"
 
 int main() {
     Groupe formation{"Licence Informatique"};

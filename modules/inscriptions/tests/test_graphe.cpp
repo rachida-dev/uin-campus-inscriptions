@@ -1,6 +1,6 @@
 #include <print>
 
-#include "GraphePrerequis.hpp"
+#include "uincampus/inscriptions/GraphePrerequis.hpp"
 
 int main() {
     GraphePrerequis g;

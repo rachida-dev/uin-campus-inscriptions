@@ -4,7 +4,7 @@
 #include <string>
 #include <vector>
 
-#include "Persistance.hpp"
+#include "uincampus/inscriptions/Persistence.hpp"
 
 namespace {
 

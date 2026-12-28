@@ -1,6 +1,6 @@
 # CMake generated Testfile for 
-# Source directory: C:/Users/user/projet_cpp23
-# Build directory: C:/Users/user/projet_cpp23/build
+# Source directory: /home/famm/Bureau/uin-campus-inscriptions
+# Build directory: /home/famm/Bureau/uin-campus-inscriptions/build
 # 
 # This file includes the relevant testing commands required for 
 # testing this directory and lists subdirectories to be tested as well.
